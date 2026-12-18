@@ -6,7 +6,7 @@ server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
 
 # Server IP address and port number
 HOST = "127.0.0.1"
-PORT = 5000
+PORT = 5267
 
 # Bind socket to address
 server_socket.bind((HOST, PORT))
